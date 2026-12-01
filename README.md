@@ -5,46 +5,44 @@ Website kinh doanh xe đạp điện – Bài tập lớn **Thiết kế và tri
 Demo: https://sucalb.github.io/XeDienMinhLong/
 
 ## Công cụ
-| Công việc | Công cụ |
-|---|---|
-| Logo, banner trang chủ, banner danh mục, mockup 14 trang | Adobe Photoshop (`*.psd`) |
-| Dựng trang, quản lý phần dùng chung | Adobe Dreamweaver – Template `Templates/main-layout.dwt` |
-| Giao diện, xử lý | HTML5, CSS3, JavaScript (ES6) |
+- **Photoshop:** logo, 3 banner trang chủ, 2 banner ngang, thiết kế 14 trang (thư mục `01. PHOTOSHOP`).
+- **Dreamweaver:** dựng trang bằng Template `Templates/main-layout.dwt` (header, menu danh mục, footer, nút liên hệ, hộp trả góp dùng chung).
+- HTML, CSS, JavaScript.
 
-### Làm việc với Dreamweaver
-- **Site → New Site**, chọn thư mục này.
-- Header, menu, footer, giỏ hàng mini, hộp so sánh, form lái thử nằm trong `Templates/main-layout.dwt`. Sửa xong bấm Save → **Update** để áp dụng cho cả 10 trang.
-- Mỗi trang chỉ sửa trong vùng `page_body` (và `page_head` nếu cần thêm CSS riêng).
+### Mở bằng Dreamweaver
+1. Site → New Site → chọn thư mục này.
+2. Sửa phần dùng chung trong `Templates/main-layout.dwt`, lưu lại → chọn **Update** để cập nhật 10 trang.
+3. Nội dung riêng của mỗi trang nằm trong vùng `page_body`.
 
-## Cấu trúc trang (4 cấp)
+## Sơ đồ trang
 ```
-index.html                                   Cấp 1 – Trang chủ
- ├── category-urban.html      Xe đạp điện đô thị   ┐
- ├── category-mini.html       Xe đạp điện mini      │
- ├── category-ebike.html      Xe điện trợ lực       │ Cấp 2 – 5 trang danh mục
- ├── category-folding.html    Xe đạp điện gấp       │
- └── category-accessory.html  Phụ kiện             ┘
-        └── product.html?sku=ML-xxx                  Cấp 3 – Chi tiết (30 sản phẩm)
-               └── cart.html → checkout.html         Cấp 4 – Giỏ hàng, đặt hàng
-search.html?q=...                                    Tìm kiếm
+index.html                              Trang chủ
+├── category-xe-dap-dien.html           Xe đạp điện
+├── category-xe-dien-hoc-sinh.html      Xe điện học sinh
+├── category-xe-may-dien.html           Xe máy điện
+├── category-xe-dap-tro-luc.html        Xe đạp trợ lực điện
+└── category-phu-tung.html              Phụ tùng & linh kiện
+      └── product.html?id=...           Chi tiết sản phẩm (36 sản phẩm)
+            └── cart.html               Giỏ hàng
+                  └── checkout.html     Thanh toán
+search.html?q=...                       Tìm kiếm
 ```
 
 ## Chức năng
-- **Xem xe:** banner trượt, danh mục, xe bán chạy, chọn xe theo nhu cầu (đi học / đi làm / đi phượt / gọn nhẹ).
-- **Tìm kiếm:** theo tên, hãng, thông số, nhu cầu; gõ không dấu được. `search.html?sale=1` lọc hàng giảm giá.
-- **Lọc danh mục:** giá tối đa (thanh kéo), quãng đường mỗi lần sạc, thương hiệu; sắp xếp; xem dạng lưới / danh sách.
-- **So sánh:** tích tối đa 3 xe, bảng so sánh tô xanh giá thấp nhất và quãng đường xa nhất.
-- **Chi tiết xe:** chọn màu, số lượng, bảng thông số, máy tính trả góp 0%, đánh giá, hỏi đáp, đăng ký lái thử.
-- **Giỏ hàng:** giỏ mini dạng ngăn kéo, sửa số lượng, thêm dịch vụ bảo hành mở rộng / bảo dưỡng.
-- **Đặt hàng:** giao tận nhà (Hà Nội miễn phí, tỉnh khác 300.000đ/xe) hoặc nhận ở showroom; tiền mặt / chuyển khoản / trả góp; kiểm tra dữ liệu từng ô.
+- Trang chủ: menu danh mục, banner trượt, mẫu xe hot, khối sản phẩm theo danh mục có nút lọc theo hãng, thương hiệu, cẩm nang, hệ thống cửa hàng.
+- Tìm kiếm: gợi ý ngay khi gõ, tìm không dấu.
+- Danh mục: lọc theo hãng, khoảng giá; sắp xếp theo tên, giá, hàng mới.
+- Chi tiết: ảnh nhiều góc, chọn màu / công suất / phiên bản, số lượng, khuyến mãi, mua ngay, thêm vào giỏ, tính trả góp 0%, đặc điểm nổi bật, bảng thông số kỹ thuật, sản phẩm liên quan.
+- Giỏ hàng: sửa số lượng, xóa, ghi chú.
+- Thanh toán: kiểm tra thông tin, giao tận nhà (Hà Nội miễn phí) hoặc nhận tại cửa hàng, COD / chuyển khoản / trả góp, mã giảm giá `MINHLONG500` (đơn từ 10 triệu), `PHUTUNG10`.
 
 ## Thư mục
 ```
 Templates/main-layout.dwt
 assets/css/main.css
-assets/js/products.js   danh mục, 30 sản phẩm, showroom
-assets/js/app.js        Store, Cart, CompareList, UI, Pages
-assets/images/          logo, banners/, products/, news/
+assets/js/products.js     danh mục, 36 sản phẩm (giá, màu, phiên bản, thông số), cửa hàng
+assets/js/app.js          giỏ hàng, tìm kiếm, lọc, trang chi tiết, thanh toán
+assets/images/            logo, banners/, products/, news/
 ```
 
-Ảnh xe, phụ kiện: ảnh thật từ Unsplash (giấy phép Unsplash). Tên cửa hàng, thương hiệu xe là giả định cho bài tập.
+Ảnh và thông số sản phẩm: các mẫu xe thật của Yadea, Osakar, Tailg, Halim, Nijia, DK Bike, Sumotor, Powelldd... dùng cho mục đích học tập. Tên cửa hàng "Minh Long" là giả định.
