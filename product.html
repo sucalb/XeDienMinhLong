@@ -6,85 +6,97 @@
 <!-- InstanceBeginEditable name="doctitle" -->
 <title>Chi tiết sản phẩm – Xe Điện Minh Long</title>
 <!-- InstanceEndEditable -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/main.css">
 <!-- InstanceBeginEditable name="page_head" --><!-- InstanceEndEditable -->
 </head>
 <body>
-<header class="hdr">
-  <div class="hdr__main"><div class="container">
-    <button class="hdr__burger" type="button" aria-label="Danh mục" data-act="drawer"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-    <a class="hdr__logo" href="index.html"><img src="assets/images/logo-minh-long-trang.png" alt="Xe Điện Minh Long" width="225" height="60"></a>
-    <form class="hdr__search" action="search.html" method="get" autocomplete="off">
-      <input type="text" name="q" id="q" placeholder="Xe điện cho học sinh, xe đạp điện Yadea...">
-      <button type="submit" aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></button>
+<header class="hd" id="hd">
+  <div class="wrap hd__in">
+    <button class="hd__burger" type="button" aria-label="Mở menu" data-act="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="hd__logo" href="index.html"><img src="assets/images/logo-minh-long.png" alt="Xe Điện Minh Long" width="180" height="40"></a>
+    <nav class="hd__nav" id="nav">
+      <a href="index.html#gioi-thieu">Về Minh Long</a>
+      <div class="hd__dd">
+        <a href="search.html">Sản phẩm <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="hd__mega">
+          <a href="category-xe-dap-dien.html"><img src="assets/images/products/yadea-i8-1.jpg" alt="" width="80" height="80" loading="lazy"><span>Xe đạp điện</span></a>
+          <a href="category-xe-dien-hoc-sinh.html"><img src="assets/images/products/yadea-x-bull-h-1.jpg" alt="" width="80" height="80" loading="lazy"><span>Xe điện học sinh</span></a>
+          <a href="category-xe-may-dien.html"><img src="assets/images/products/yadea-ova-1.jpg" alt="" width="80" height="80" loading="lazy"><span>Xe máy điện</span></a>
+          <a href="category-xe-dap-tro-luc.html"><img src="assets/images/products/yadea-vito-1.jpg" alt="" width="80" height="80" loading="lazy"><span>Xe đạp trợ lực điện</span></a>
+          <a href="category-phu-tung.html"><img src="assets/images/products/sac-48v-12ah-1.jpg" alt="" width="80" height="80" loading="lazy"><span>Phụ tùng & linh kiện</span></a>
+        </div>
+      </div>
+      <a href="index.html#cua-hang">Hệ thống cửa hàng</a>
+      <a href="index.html#tin-tuc">Tin tức</a>
+      <a class="hd__hot" href="search.html?sale=1">Khuyến mãi<em>HOT</em></a>
+    </nav>
+    <a class="btn btn--red hd__cta" href="index.html#lai-thu">Đăng ký lái thử</a>
+    <button class="hd__icon" type="button" aria-label="Tìm kiếm" data-act="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></button>
+    <a class="hd__icon hd__cart" href="cart.html" aria-label="Giỏ hàng"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><em id="cartCount">0</em></a>
+  </div>
+  <form class="hd__search" id="hdSearch" action="search.html" method="get" autocomplete="off">
+    <div class="wrap">
+      <input type="text" name="q" id="q" placeholder="Bạn tìm xe gì? Ví dụ: Yadea, xe đi học, sạc 48V...">
+      <button class="btn btn--red" type="submit">Tìm kiếm</button>
       <div class="suggest" id="suggest"></div>
-    </form>
-    <a class="hdr__item" href="tel:0968230909"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Gọi mua hàng<b>0968 230 909</b></span></a>
-    <a class="hdr__item hide-md" href="index.html#cua-hang"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Hệ thống<b>cửa hàng</b></span></a>
-    <a class="hdr__item hide-md" href="#"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Tài khoản<b>Đăng nhập</b></span></a>
-    <a class="hdr__cart" href="cart.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.3h8.6a1.5 1.5 0 0 0 1.5-1.2L21.5 8H6.4"/></svg><em id="cartCount">0</em><span>Giỏ<br>hàng</span></a>
-  </div></div>
-  <div class="hdr__sub"><div class="container">
-    <div class="catmenu" id="catmenu">
-      <div class="catmenu__title"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg> DANH MỤC SẢN PHẨM</div>
-      <ul class="catmenu__list">
-          <li><a href="index.html"><img src="assets/images/products/yadea-odora-h-1.jpg" alt="" width="26" height="26">Trang chủ</a></li>
-          <li><a href="category-xe-dap-dien.html"><img src="assets/images/products/yadea-i8-1.jpg" alt="" width="26" height="26">Xe đạp điện<span class="caret">›</span></a></li>
-          <li><a href="category-xe-dien-hoc-sinh.html"><img src="assets/images/products/yadea-x-bull-h-1.jpg" alt="" width="26" height="26">Xe điện học sinh<span class="caret">›</span></a></li>
-          <li><a href="category-xe-may-dien.html"><img src="assets/images/products/yadea-ova-1.jpg" alt="" width="26" height="26">Xe máy điện<span class="caret">›</span></a></li>
-          <li><a href="category-xe-dap-tro-luc.html"><img src="assets/images/products/yadea-vito-1.jpg" alt="" width="26" height="26">Xe đạp trợ lực điện<span class="caret">›</span></a></li>
-          <li><a href="category-phu-tung.html"><img src="assets/images/products/sac-48v-12ah-1.jpg" alt="" width="26" height="26">Phụ tùng & linh kiện<span class="caret">›</span></a></li>
-          <li><a href="search.html?sale=1"><img src="assets/images/products/halim-vespa-sv-1.jpg" alt="" width="26" height="26">Xe đang giảm giá</a></li>
-          <li><a href="index.html#tin-tuc"><img src="assets/images/products/tay-thang-1.jpg" alt="" width="26" height="26">Kinh nghiệm dùng xe</a></li>
-      </ul>
     </div>
-    <ul class="policy-links">
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><a href="#">Chính sách bảo hành &amp; hậu mãi</a></li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="14" height="11"/><path d="M15 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><a href="#">Phương thức giao hàng &amp; phí vận chuyển</a></li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><a href="checkout.html">Mua trả góp 0%</a></li>
-    </ul>
-  </div></div>
+  </form>
+  <div class="strip" id="strip">
+    <div class="wrap"><span class="strip__new">MỚI</span><b>THU CŨ ĐỔI MỚI</b><span class="strip__more">· Trợ giá đến <b>2.000.000đ</b> · Định giá xe cũ trong 2 phút</span>
+      <a href="index.html#doi-xe">Định giá ngay ›</a><button type="button" data-act="strip" aria-label="Ẩn thông báo">×</button></div>
+  </div>
 </header>
 <!-- InstanceBeginEditable name="page_body" -->
 <main id="page" data-page="product">
-  <div class="container">
+  <div class="wrap">
     <div class="crumb" id="crumb"></div>
     <div class="pd">
-      <div class="pd__main">
-        <div class="gallery">
-          <div class="gallery__big"><img id="bigImg" src="" alt=""></div>
-          <div class="gallery__thumbs" id="thumbs"></div>
-        </div>
-        <div class="pd__info" id="pdInfo"></div>
+      <div class="pd__gal">
+        <div class="pd__big"><img id="bigImg" src="" alt=""></div>
+        <div class="pd__thumbs" id="thumbs"></div>
       </div>
-      <aside class="pd__side">
-        <div class="side-box">
-          <p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="14" height="11"/><path d="M15 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Giao xe miễn phí trong 24h<br><small>(chỉ áp dụng khu vực nội thành Hà Nội)</small></span></p>
-          <p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span>Trả góp lãi suất 0% qua thẻ tín dụng Visa, Master, JCB</span></p>
-          <p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Bảo hành động cơ 3 năm, ắc quy 12 tháng</span></p>
-        </div>
-        <div class="side-box"><h4>Phương thức thanh toán</h4><p class="paylogos"><span>VISA</span><span>Master</span><span>MoMo</span><span>VNPAY</span></p></div>
-      </aside>
+      <div class="pd__info" id="pdInfo"></div>
     </div>
-    <div class="pd-detail">
-      <section class="box"><h2 class="box__title">Đặc điểm nổi bật</h2><div class="clamp" id="desc"></div><button class="more" type="button" data-more="desc">Xem thêm</button></section>
-      <section class="box"><h2 class="box__title">Thông số kỹ thuật</h2><div class="clamp" id="specWrap"><table class="spec" id="spec"></table></div><button class="more" type="button" data-more="specWrap">Xem thêm</button></section>
+    <div class="perks">
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="5" width="14" height="11"/><path d="M15 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span><b>Giao hàng</b>Tận nhà nội thành</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Bảo hành</b>Động cơ đến 3 năm</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Hỗ trợ</b>0968 230 909</span></div>
     </div>
-    <section class="box"><div class="box__head"><h2>Sản phẩm liên quan</h2></div><div class="pgrid pgrid--5" id="related"></div></section>
+    <section class="sec closeup">
+      <h2 class="sec__t">Ngắm nhìn cận cảnh</h2>
+      <div class="closeup__in"><div class="acc" id="acc"></div><div class="closeup__img"><img id="closeImg" src="" alt=""></div></div>
+    </section>
+    <section class="sec">
+      <h2 class="sec__t">Thông số kỹ thuật</h2>
+      <div class="specs" id="specs"></div>
+    </section>
+    <section class="sec">
+      <h2 class="sec__t">Có thể bạn quan tâm</h2>
+      <div class="grid" id="related"></div>
+    </section>
   </div>
 </main>
 <!-- InstanceEndEditable -->
-<footer class="ftr">
-  <div class="container ftr__cols">
-    <div>
-      <img src="assets/images/logo-minh-long-trang.png" alt="Xe Điện Minh Long" width="200" height="53">
-      <p>Hệ thống cửa hàng xe đạp điện, xe máy điện chính hãng tại Hà Nội. Đại lý Yadea, Osakar, Tailg, Halim, Nijia.</p>
-      <p><b>CS1:</b> 96 Định Công, Hoàng Mai, Hà Nội</p>
-      <p><b>CS2:</b> 135 Xuân Thủy, Cầu Giấy, Hà Nội</p>
-      <p><b>CS3:</b> 421 Nguyễn Văn Cừ, Long Biên, Hà Nội</p>
+<div class="perkbar">
+  <div class="wrap">
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Bảo hành động cơ đến 3 năm</span></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="5" width="14" height="11"/><path d="M15 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Giao xe tận nhà nội thành</span></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><span>Bảo dưỡng miễn phí trọn đời</span></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/></svg><span>3 cửa hàng tại Hà Nội</span></div>
+  </div>
+</div>
+<footer class="ft">
+  <div class="wrap ft__cols">
+    <div class="ft__about">
+      <img src="assets/images/logo-minh-long.png" alt="Xe Điện Minh Long" width="180" height="40">
+      <p><b>CÔNG TY TNHH XE ĐIỆN MINH LONG</b></p>
+      <p>Đại lý xe đạp điện, xe máy điện chính hãng Yadea, Osakar, Tailg, Halim, Nijia tại Hà Nội.</p>
+      <p>Hotline: <a href="tel:0968230909"><b>0968 230 909</b></a> · Email: cskh@xedienminhlong.vn</p>
+      <p>Giờ mở cửa: 7:30 – 21:00 (cả thứ 7, chủ nhật)</p>
     </div>
-    <div><h4>Danh mục sản phẩm</h4><ul>
+    <div><h4>Sản phẩm</h4><ul>
         <li><a href="category-xe-dap-dien.html">Xe đạp điện</a></li>
         <li><a href="category-xe-dien-hoc-sinh.html">Xe điện học sinh</a></li>
         <li><a href="category-xe-may-dien.html">Xe máy điện</a></li>
@@ -92,28 +104,30 @@
         <li><a href="category-phu-tung.html">Phụ tùng & linh kiện</a></li>
     </ul></div>
     <div><h4>Chính sách</h4><ul>
-        <li><a href="#">Chính sách bảo hành &amp; hậu mãi</a></li>
-        <li><a href="#">Giao hàng &amp; phí vận chuyển</a></li>
-        <li><a href="checkout.html">Hướng dẫn mua trả góp</a></li>
+        <li><a href="#">Chính sách bảo hành</a></li>
         <li><a href="#">Chính sách đổi trả</a></li>
+        <li><a href="#">Giao hàng &amp; lắp đặt</a></li>
+        <li><a href="checkout.html">Hướng dẫn mua trả góp</a></li>
         <li><a href="#">Chính sách bảo mật</a></li>
     </ul></div>
-    <div><h4>Liên hệ</h4>
-      <p class="ftr__hot">Hotline: <a href="tel:0968230909">0968 230 909</a></p>
-      <p>Email: cskh@xedienminhlong.vn</p>
-      <p>Giờ mở cửa: 7:30 – 21:00 (cả T7, CN)</p>
-      <p class="ftr__pay"><span>COD</span><span>VISA</span><span>Master</span><span>MoMo</span><span>VNPAY</span></p>
+    <div><h4>Cửa hàng</h4><ul class="ft__stores">
+        <li><b>CS1:</b> 96 Định Công, Hoàng Mai</li>
+        <li><b>CS2:</b> 135 Xuân Thủy, Cầu Giấy</li>
+        <li><b>CS3:</b> 421 Nguyễn Văn Cừ, Long Biên</li>
+    </ul>
+      <p class="ft__pay"><span>COD</span><span>VISA</span><span>Master</span><span>MoMo</span><span>VNPAY</span></p>
     </div>
   </div>
-  <div class="ftr__copy">© 2026 Xe Điện Minh Long · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21 – Đề 2309</div>
+  <div class="ft__copy">© 2026 Xe Điện Minh Long · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21 – Đề 2309</div>
 </footer>
-<div class="float-contact">
-  <a class="fc-zalo" href="#" title="Chat Zalo">Zalo</a>
-  <a class="fc-phone" href="tel:0968230909" title="Gọi ngay"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<div class="float">
+  <a class="float__phone" href="tel:0968230909" title="Gọi 0968 230 909"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="float__zalo" href="#" title="Chat Zalo">Zalo</a>
+  <a class="float__top" href="#" title="Lên đầu trang" data-act="top">↑</a>
 </div>
 <div class="overlay" id="overlay"></div>
 <div class="modal" id="installModal"><div class="modal__box">
-  <div class="modal__head">MUA TRẢ GÓP 0%<button type="button" data-act="close" aria-label="Đóng">×</button></div>
+  <div class="modal__head">Mua trả góp 0%<button type="button" data-act="close" aria-label="Đóng">×</button></div>
   <div class="modal__body" id="installBody"></div>
 </div></div>
 <div class="toast" id="toast"></div>

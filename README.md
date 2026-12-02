@@ -5,8 +5,8 @@ Website kinh doanh xe đạp điện – Bài tập lớn **Thiết kế và tri
 Demo: https://sucalb.github.io/XeDienMinhLong/
 
 ## Công cụ
-- **Photoshop:** logo, 3 banner trang chủ, 2 banner ngang, thiết kế 14 trang (thư mục `01. PHOTOSHOP`).
-- **Dreamweaver:** dựng trang bằng Template `Templates/main-layout.dwt` (header, menu danh mục, footer, nút liên hệ, hộp trả góp dùng chung).
+- **Photoshop:** logo, 3 banner trang chủ, 5 banner đầu trang danh mục, ảnh khối đăng ký lái thử, thiết kế 14 trang (thư mục `01. PHOTOSHOP`).
+- **Dreamweaver:** dựng trang bằng Template `Templates/main-layout.dwt` (header, menu sản phẩm, thanh khuyến mãi, dải cam kết, footer, nút liên hệ, hộp trả góp dùng chung).
 - HTML, CSS, JavaScript.
 
 ### Mở bằng Dreamweaver
@@ -29,10 +29,10 @@ search.html?q=...                       Tìm kiếm
 ```
 
 ## Chức năng
-- Trang chủ: menu danh mục, banner trượt, mẫu xe hot, khối sản phẩm theo danh mục có nút lọc theo hãng, thương hiệu, cẩm nang, hệ thống cửa hàng.
+- Trang chủ: banner trượt, công cụ định giá thu cũ đổi mới, sản phẩm bán chạy (chuyển mẫu xe), lưới xe theo tab danh mục, số liệu cửa hàng, tin tức, form đăng ký lái thử (kiểm tra số điện thoại), hệ thống cửa hàng.
 - Tìm kiếm: gợi ý ngay khi gõ, tìm không dấu.
-- Danh mục: lọc theo hãng, khoảng giá; sắp xếp theo tên, giá, hàng mới.
-- Chi tiết: ảnh nhiều góc, chọn màu / công suất / phiên bản, số lượng, khuyến mãi, mua ngay, thêm vào giỏ, tính trả góp 0%, đặc điểm nổi bật, bảng thông số kỹ thuật, sản phẩm liên quan.
+- Danh mục: lọc theo hãng (nút bo tròn), mức giá, tìm trong danh mục; sắp xếp theo giá, tên, mới nhất.
+- Chi tiết: ảnh nhiều góc, chọn màu (chấm màu) / công suất / phiên bản, số lượng, mua ngay, thêm vào giỏ, tính trả góp 0%, quà tặng, mục "Ngắm nhìn cận cảnh" dạng accordion, bảng thông số chia nhóm, sản phẩm liên quan.
 - Giỏ hàng: sửa số lượng, xóa, ghi chú.
 - Thanh toán: kiểm tra thông tin, giao tận nhà (Hà Nội miễn phí) hoặc nhận tại cửa hàng, COD / chuyển khoản / trả góp, mã giảm giá `MINHLONG500` (đơn từ 10 triệu), `PHUTUNG10`.
 
